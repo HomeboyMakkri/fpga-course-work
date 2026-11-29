@@ -21,7 +21,7 @@ module rtl8211e_init_tb;
  always @(posedge mdc) begin
    frame={frame[62:0],mdio};
    if(bit_count==45) begin
-     if(frame[13:12]!=2'b01 || frame[9:5]!=3) $fatal(1,"MDIO ST/address");
+     if(frame[13:12]!=2'b01 || frame[9:5]!=5'd1) $fatal(1,"MDIO ST/address");
      reading=frame[11:10]==2'b10;
      address=frame[4:0];
      case(address)

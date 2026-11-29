@@ -1,0 +1,19 @@
+
+Name           : Ethernet
+InterfaceIndex : 14
+Status         : Up
+LinkSpeed      : 1 Gbps
+
+
+Fresh ARP: ifIndex=14, 192.168.1.10 -> 192.168.1.128, code=0, MAC=02:00:00:00:00:50
+ifIndex=14 ('192.168.1.10', 62260) -> ('192.168.1.128', 1234) GET 01 80
+  Reply 00 01 00 01, channel 1: OFF
+ifIndex=14 ('192.168.1.10', 62261) -> ('192.168.1.128', 1234) GET 02 80
+  Reply 00 02 00 01, channel 2: OFF
+ifIndex=14 ('192.168.1.10', 62262) -> ('192.168.1.128', 1234) GET 03 80
+  Reply 00 03 00 01, channel 3: OFF
+
+InterfaceIndex   : 14
+IPAddress        : 192.168.1.128
+LinkLayerAddress : 02-00-00-00-00-50
+State            : Reachable

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "pps-1.sr",
+    "modes": [
+      0,
+      1,
+      2
+    ],
+    "samples": 39000000,
+    "sample_rate": 12000000
+  },
+  {
+    "file": "pps-2.sr",
+    "modes": [
+      1,
+      2,
+      3
+    ],
+    "samples": 39000000,
+    "sample_rate": 12000000
+  },
+  {
+    "file": "pps-3.sr",
+    "modes": [
+      2,
+      3,
+      0
+    ],
+    "samples": 39000000,
+    "sample_rate": 12000000
+  },
+  {
+    "file": "pps-4.sr",
+    "modes": [
+      3,
+      0,
+      1
+    ],
+    "samples": 39000000,
+    "sample_rate": 12000000
+  }
+]

@@ -1,8 +1,8 @@
 # Smart Artix: проект, загрузка и управление PPS
 
 Все файлы находятся в этом репозитории `fpga-course-work`.
-7 ноября 2026 Ethernet-прошивка загружена в SRAM FPGA, DONE=1; Flash сохранена.
-[Протокол загрузки](vivado/reports/ethernet_step7/PROGRAMMING.md). Ethernet/PPS на плате ещё не измерены.
+29 ноября 2026 штатная Ethernet-прошивка с адресом PHY `1` загружена в SRAM FPGA.
+На плате подтверждены ARP, UDP GET и режимы OFF/1/10/100 PPS на трёх выходах.
 
 | Что открыть | Расположение |
 |---|---|

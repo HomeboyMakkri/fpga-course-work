@@ -1,0 +1,14 @@
+ifIndex=14 01 02 -> 00 01 02 01 (10 PPS)
+ifIndex=14 02 02 -> 00 02 02 01 (10 PPS)
+ifIndex=14 03 03 -> 00 03 03 01 (100 PPS)
+ifIndex=14 01 03 -> 00 01 03 01 (100 PPS)
+ifIndex=14 01 80 -> 00 01 03 01 (100 PPS)
+PPS1 changed 10 -> 100 PPS, first intervals ms: [100.005833, 100.005917, 100.005833, 100.005917, 100.005833, 100.005917, 100.005833, 100.005917, 100.005833, 16.959833, 10.000583, 10.000583, 10.000583, 10.000583]
+PPS2 D2: 24 intervals across the switch, 1200070..1200071 samples
+PPS3 D1: 249 intervals across the switch, 120007..120008 samples
+ifIndex=14 01 00 -> 00 01 00 01 (OFF)
+ifIndex=14 01 80 -> 00 01 00 01 (OFF)
+ifIndex=14 02 00 -> 00 02 00 01 (OFF)
+ifIndex=14 02 80 -> 00 02 00 01 (OFF)
+ifIndex=14 03 00 -> 00 03 00 01 (OFF)
+ifIndex=14 03 80 -> 00 03 00 01 (OFF)

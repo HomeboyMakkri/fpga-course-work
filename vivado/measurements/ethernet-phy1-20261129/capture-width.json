@@ -1,0 +1,10 @@
+{
+  "file": "pps-width.sr",
+  "modes": [
+    3,
+    3,
+    3
+  ],
+  "samples": 12000000,
+  "sample_rate": 24000000
+}

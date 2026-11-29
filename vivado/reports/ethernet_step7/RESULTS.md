@@ -87,7 +87,8 @@ feedback, IDELAY REFCLK и forwarded TX clock, без незаданных data 
 
 ## Файлы и границы результата
 
-Новый [bitstream](../../bitstream/smart_artix_ethernet.bit):
+Bitstream этой проверки находится в `vivado/bitstream/smart_artix_ethernet.bit`
+в коммите `b299783`. Текущий файл по этому пути пересобран 29 ноября с адресом PHY `1`.
 SHA256 `c5202dbf9f283cfe54e223d6187e36ec05e81b4c82327805c49e911cc6e81cd9`.
 Старая автономная PPS-конфигурация не изменена:
 SHA256 `70bd92555e1eeea93d9aec32a41df9dad6eb32528ab6b457f1a56afe978dfef4`.

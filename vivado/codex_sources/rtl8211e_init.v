@@ -26,7 +26,7 @@ module rtl8211e_init #(
    done<=0;
    if(rst) begin active<=0; mdc<=0; divider<=0; bit_index<=0; ta_error<=0; serial<=0; read_data<=0; end
    else if(start && !active) begin
-     serial<={32'hffffffff,2'b01,read_op ? 2'b10 : 2'b01,5'd3,address,2'b10,write_data};
+     serial<={32'hffffffff,2'b01,read_op ? 2'b10 : 2'b01,5'd1,address,2'b10,write_data};
      bit_index<=63; active<=1; divider<=0; mdc<=0; ta_error<=0; read_data<=0;
    end else if(active) begin
      if(divider==MDC_HALF-1) begin
